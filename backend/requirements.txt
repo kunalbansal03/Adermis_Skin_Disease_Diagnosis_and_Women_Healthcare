@@ -1,0 +1,53 @@
+# ---------------- Core Framework ----------------
+flask==3.0.3
+flask-cors==4.0.1
+flask-socketio==5.3.6
+gunicorn==23.0.0
+eventlet==0.36.1
+werkzeug==3.0.3
+jinja2==3.1.4
+
+# ---------------- Deep Learning ----------------
+torch==2.0.1
+torchvision==0.15.2
+pillow==9.4.0
+
+# ---------------- Image & Video ----------------
+opencv-python==4.10.0.84
+gdown==5.2.0
+
+# ---------------- NLP / LLM Integration ----------------
+transformers==4.48.1
+sentence-transformers==3.4.0
+langchain==0.3.9
+langchain-community==0.3.9
+langchain-core==0.3.29
+langchain-groq==0.2.3
+google-generativeai==0.8.3
+openai==1.60.1
+tiktoken==0.4.0
+dataclasses-json==0.6.7
+
+# ---------------- Mapping & Location ----------------
+googlemaps==4.5.3
+geopy==2.3.0
+folium==0.19.4
+streamlit-folium==0.7.0
+
+# ---------------- Utilities ----------------
+python-dotenv==1.0.1
+requests==2.32.3
+pandas==2.2.3
+numpy==1.26.4
+scipy==1.13.1
+grpcio==1.69.0
+
+# ---------------- Optional: For local testing/UI ----------------
+streamlit==1.41.1
+
+# ---------------- Comments ----------------
+# - Flask serves API + camera stream
+# - Gemini API via google-generativeai
+# - Model auto-downloads with gdown
+# - Eventlet + Gunicorn for async deployment
+# - Compatible with Python 3.11–3.12

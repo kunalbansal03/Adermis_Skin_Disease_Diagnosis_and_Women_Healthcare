@@ -1,0 +1,17 @@
+# Core Flask backend
+Flask==3.0.2
+Flask-Cors==4.0.1
+
+# Deep learning + image processing
+torch==2.0.1
+torchvision==0.15.2
+opencv-python-headless==4.11.0.86
+Pillow==9.4.0
+
+# Google Gemini + API calls
+google-generativeai==0.8.3
+requests==2.32.3
+gdown==5.2.0
+
+# Environment management
+python-dotenv==1.0.0
